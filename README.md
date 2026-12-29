@@ -2,7 +2,7 @@
 
 Tunahan Güder, Yıldız Teknik Üniversitesi, Kollektif Öğrenme
 
-Qwen3.5-0.8B modelinin dil bileşenini yaklaşık 752 milyondan 1,5 milyar parametreye genişlettim. M00 başlangıç modeli, M01 derinlik, M02 MLP genişliği, M03 simetrik ve M04 pertürbasyonlu HyperCloning deneyidir.
+Qwen3.5-0.8B modelinin dil bileşenini yaklaşık 752 milyondan 1,5 milyar parametreye genişletildi. M00 başlangıç modeli, M01 derinlik, M02 MLP genişliği, M03 simetrik ve M04 pertürbasyonlu HyperCloning deneyidir.
 
 ## Sonuçları inceleme
 
@@ -12,12 +12,12 @@ Python 3 ile depo kökünden `python analysis/summary.py` komutunu çalıştır�
 
 ## Kaynak kod ve kapsam
 
-- src/expansion altında dört özgün genişletme betiği yer alır.
+- src/expansion altında dört genişletme betiği yer alır.
 - experiments altında S03 veri hazırlama, S04 sürekli ön eğitim, S05 ince ayar, S06 değerlendirme ve GSM8K kuyruk yönetimi bulunur.
 - S08–S10 uzun FineMath koşusunu ve ara modelleri kapsar. Bağımsız 10M deneyi ile uzun koşunun 10M noktası farklıdır.
 - S11_Recovery250M.py, Dolly ile genel talimat eğitimini ve ardından GSM8K ince ayarını içerir.
 
-Paylaşılan arşivde bulunmayan configs, src/models ve src/utils modüllerini deney kayıtlarından yeniden oluşturdum. Özellikle pertürbasyon katsayısını (0,30) ve model yükleme davranışını özgün Colab yapılandırmasıyla karşılaştırın. GPU eğitimi bu paket üzerinde yeniden çalıştırılmadı. Özgün S12 defteri, ağırlıklar, veri dosyaları ve ara kayıtlar pakette yoktur.
+Paylaşılan arşivde bulunmayan configs, src/models ve src/utils modüllerini deney kayıtlarından yeniden oluşturuldu. Özellikle pertürbasyon katsayısını (0,30) ve model yükleme davranışını özgün Colab yapılandırmasıyla karşılaştırın. GPU eğitimi bu paket üzerinde yeniden çalıştırılmadı. Özgün S12 defteri, ağırlıklar, veri dosyaları ve ara kayıtlar pakette yoktur.
 
 ## Eğitim ortamı
 
